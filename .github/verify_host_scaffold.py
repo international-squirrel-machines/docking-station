@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-SOURCE_REVISION = "98f5c515602d6a5f3428cb543b7c2596f46ca887"
+SOURCE_REVISION = "1e7f6c93bb9fa88a6060b67d5cb8532861da5914"
 EXPECTED = json.loads("{\n  \"detached\": [],\n  \"attached\": [\n    \"display\",\n    \"ethernet\",\n    \"host_charging\",\n    \"usb_expansion\"\n  ],\n  \"no_display_sink\": [\n    \"usb_expansion\"\n  ]\n}")
 
 
